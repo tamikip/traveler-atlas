@@ -12,10 +12,12 @@ repositories {
         url = uri('https://api.modrinth.com/maven')
         content { includeGroup 'maven.modrinth' }
     }
+    mavenCentral()
 }
 dependencies {
     compileOnly 'maven.modrinth:waystones:6Z6MQ6os' // 21.1.46 for NeoForge 1.21.1
     compileOnly 'maven.modrinth:balm:CquiaiDj' // 21.0.66 for NeoForge 1.21.1
+    testRuntimeOnly 'com.google.code.gson:gson:2.10.1'
 }
 tasks.named('jar') {
     from(['LICENSE', 'NOTICE']) { into 'META-INF' }
