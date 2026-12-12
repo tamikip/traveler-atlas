@@ -1,0 +1,29 @@
+{
+  "title": {
+    "translate": "quest.sample.ancient_city"
+  },
+  "category": 0,
+  "order": 0,
+  "icon": "minecraft:echo_shard",
+  "chapter": {
+    "translate": "quest.ancient.chapter"
+  },
+  "objective": {
+    "translate": "quest.ancient.objective"
+  },
+  "description": {
+    "translate": "quest.ancient.description"
+  },
+  "completed_description": {
+    "translate": "quest.ancient.complete_description"
+  },
+  "location": {
+    "translate": "quest.ancient.location"
+  },
+  "goal": {
+    "type": "structure",
+    "structure": "minecraft:ancient_city",
+    "dimension": "minecraft:overworld",
+    "radius": 100
+  }
+}

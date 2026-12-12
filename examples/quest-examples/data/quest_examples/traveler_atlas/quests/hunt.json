@@ -1,0 +1,17 @@
+{
+  "title": "击败三只僵尸",
+  "category": 2,
+  "order": 107,
+  "chapter": "数据包任务示例",
+  "objective": "击败三只僵尸",
+  "description": "这是可编辑的数据包任务示例。任务接受后开始检测；提交类任务需要点击提交。",
+  "location": "",
+  "goal": {
+    "type": "kill",
+    "entity": "minecraft:zombie",
+    "count": 3
+  },
+  "requires": [],
+  "rewards": [],
+  "experience": 0
+}

@@ -1,0 +1,75 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.141'
+}
+group = 'com.tamikip.atlas'
+version = '0.9.1'
+base { archivesName = 'traveler-atlas-neoforge-1.21.1' }
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+repositories {
+    maven {
+        name = 'Modrinth'
+        url = uri('https://api.modrinth.com/maven')
+        content { includeGroup 'maven.modrinth' }
+    }
+}
+dependencies {
+    compileOnly 'maven.modrinth:waystones:6Z6MQ6os' // 21.1.46 for NeoForge 1.21.1
+    compileOnly 'maven.modrinth:balm:CquiaiDj' // 21.0.66 for NeoForge 1.21.1
+}
+tasks.named('jar') {
+    from('LICENSE', 'NOTICE') { into 'META-INF' }
+}
+neoForge {
+    version = '21.1.228'
+    mods { traveler_atlas { sourceSet(sourceSets.main) } }
+    runs {
+        client { client() }
+        server { server(); programArgument '--nogui' }
+    }
+}
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }
+tasks.register('atlasTest', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.tamikip.atlas.data.AtlasTest'
+}
+tasks.named('check') { dependsOn atlasTest }
+tasks.register('regionOverlayTest', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.tamikip.atlas.data.RegionOverlayTest'
+}
+tasks.named('check') { dependsOn regionOverlayTest }
+tasks.register('questNoticesTest', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.tamikip.atlas.data.QuestNoticesTest'
+}
+tasks.named('check') { dependsOn questNoticesTest }
+tasks.register('navigationTest', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.tamikip.atlas.data.NavigationTest'
+}
+tasks.named('check') { dependsOn navigationTest }
+
+tasks.register('regionArrivalTest', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.tamikip.atlas.data.RegionArrivalTest'
+}
+
+tasks.named('check') { dependsOn regionArrivalTest }
+tasks.register('ancientQuestTest', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.tamikip.atlas.data.AncientQuestTest'
+}
+tasks.named('check') { dependsOn ancientQuestTest }
+tasks.register('questDefinitionTest', JavaExec) {
+    dependsOn testClasses
+    classpath = sourceSets.test.runtimeClasspath
+    mainClass = 'com.tamikip.atlas.data.QuestDefinitionTest'
+}
+tasks.named('check') { dependsOn questDefinitionTest }

@@ -1,0 +1,16 @@
+{
+  "title": "使用工作台",
+  "category": 2,
+  "order": 112,
+  "chapter": "数据包任务示例",
+  "objective": "使用工作台",
+  "description": "这是可编辑的数据包任务示例。任务接受后开始检测；提交类任务需要点击提交。",
+  "location": "",
+  "goal": {
+    "type": "interact_block",
+    "block": "minecraft:crafting_table"
+  },
+  "requires": [],
+  "rewards": [],
+  "experience": 0
+}

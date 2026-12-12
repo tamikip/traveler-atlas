@@ -1,0 +1,24 @@
+{
+  "title": "交付木材",
+  "category": 2,
+  "order": 101,
+  "chapter": "数据包任务示例",
+  "objective": "交付木材",
+  "description": "这是可编辑的数据包任务示例。任务接受后开始检测；提交类任务需要点击提交。",
+  "location": "",
+  "goal": {
+    "type": "item_submit",
+    "item": "#minecraft:logs",
+    "count": 8
+  },
+  "requires": [
+    "quest_examples:gather_logs"
+  ],
+  "rewards": [
+    {
+      "item": "minecraft:emerald",
+      "count": 2
+    }
+  ],
+  "experience": 10
+}

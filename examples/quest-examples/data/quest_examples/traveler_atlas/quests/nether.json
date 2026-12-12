@@ -1,0 +1,16 @@
+{
+  "title": "踏入下界",
+  "category": 2,
+  "order": 104,
+  "chapter": "数据包任务示例",
+  "objective": "踏入下界",
+  "description": "这是可编辑的数据包任务示例。任务接受后开始检测；提交类任务需要点击提交。",
+  "location": "",
+  "goal": {
+    "type": "dimension",
+    "dimension": "minecraft:the_nether"
+  },
+  "requires": [],
+  "rewards": [],
+  "experience": 0
+}

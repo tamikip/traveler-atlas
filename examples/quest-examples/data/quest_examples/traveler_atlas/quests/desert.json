@@ -1,0 +1,16 @@
+{
+  "title": "寻找沙漠",
+  "category": 2,
+  "order": 105,
+  "chapter": "数据包任务示例",
+  "objective": "寻找沙漠",
+  "description": "这是可编辑的数据包任务示例。任务接受后开始检测；提交类任务需要点击提交。",
+  "location": "",
+  "goal": {
+    "type": "biome",
+    "biome": "minecraft:desert"
+  },
+  "requires": [],
+  "rewards": [],
+  "experience": 0
+}

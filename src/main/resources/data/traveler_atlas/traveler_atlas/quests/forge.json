@@ -1,0 +1,23 @@
+{
+  "title": {
+    "translate": "quest.sample.forge"
+  },
+  "category": 1,
+  "order": 2,
+  "icon": "minecraft:iron_ingot",
+  "chapter": {
+    "translate": "quest.presentation.chapter"
+  },
+  "objective": {
+    "translate": "quest.objective.placeholder"
+  },
+  "description": {
+    "translate": "quest.description.placeholder"
+  },
+  "location": {
+    "translate": "quest.location.placeholder"
+  },
+  "goal": {
+    "type": "preview"
+  }
+}

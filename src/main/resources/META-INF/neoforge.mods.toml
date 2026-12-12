@@ -1,0 +1,23 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="Apache-2.0"
+issueTrackerURL="https://github.com/tamikip/traveler-atlas/issues"
+[[mods]]
+modId="traveler_atlas"
+version="0.9.1"
+displayName="Traveler's Atlas | 旅行图志"
+displayURL="https://github.com/tamikip/traveler-atlas"
+authors="tamikip"
+description='''An exploration atlas with illustrated terrain, biome borders, biome names and discovered structure markers. Press M to open.'''
+[[dependencies.traveler_atlas]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.228,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.traveler_atlas]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"

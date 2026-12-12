@@ -1,0 +1,23 @@
+{
+  "title": {
+    "translate": "quest.sample.horizon"
+  },
+  "category": 0,
+  "order": 3,
+  "icon": "minecraft:nether_star",
+  "chapter": {
+    "translate": "quest.presentation.chapter"
+  },
+  "objective": {
+    "translate": "quest.objective.placeholder"
+  },
+  "description": {
+    "translate": "quest.description.placeholder"
+  },
+  "location": {
+    "translate": "quest.location.placeholder"
+  },
+  "goal": {
+    "type": "preview"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "title": {
+    "translate": "quest.sample.courier"
+  },
+  "category": 3,
+  "order": 3,
+  "icon": "minecraft:paper",
+  "chapter": {
+    "translate": "quest.presentation.chapter"
+  },
+  "objective": {
+    "translate": "quest.objective.placeholder"
+  },
+  "description": {
+    "translate": "quest.description.placeholder"
+  },
+  "location": {
+    "translate": "quest.location.placeholder"
+  },
+  "goal": {
+    "type": "preview"
+  }
+}

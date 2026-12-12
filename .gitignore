@@ -1,0 +1,12 @@
+/.gradle/
+/build/
+/run/
+/runs/
+/output/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+*.iml
+.env

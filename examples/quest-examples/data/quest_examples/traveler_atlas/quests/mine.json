@@ -1,0 +1,17 @@
+{
+  "title": "采集十块石头",
+  "category": 2,
+  "order": 108,
+  "chapter": "数据包任务示例",
+  "objective": "采集十块石头",
+  "description": "这是可编辑的数据包任务示例。任务接受后开始检测；提交类任务需要点击提交。",
+  "location": "",
+  "goal": {
+    "type": "block_break",
+    "block": "minecraft:stone",
+    "count": 10
+  },
+  "requires": [],
+  "rewards": [],
+  "experience": 0
+}

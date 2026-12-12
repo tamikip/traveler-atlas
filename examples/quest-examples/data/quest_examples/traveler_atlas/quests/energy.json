@@ -1,0 +1,16 @@
+{
+  "title": "提交 FE 能量",
+  "category": 2,
+  "order": 114,
+  "chapter": "数据包任务示例",
+  "objective": "提交 FE 能量",
+  "description": "这是可编辑的数据包任务示例。任务接受后开始检测；提交类任务需要点击提交。",
+  "location": "",
+  "goal": {
+    "type": "energy_submit",
+    "count": 10000
+  },
+  "requires": [],
+  "rewards": [],
+  "experience": 0
+}
