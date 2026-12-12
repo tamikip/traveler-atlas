@@ -18,7 +18,7 @@ dependencies {
     compileOnly 'maven.modrinth:balm:CquiaiDj' // 21.0.66 for NeoForge 1.21.1
 }
 tasks.named('jar') {
-    from('LICENSE', 'NOTICE') { into 'META-INF' }
+    from(['LICENSE', 'NOTICE']) { into 'META-INF' }
 }
 neoForge {
     version = '21.1.228'
